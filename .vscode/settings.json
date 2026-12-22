@@ -1,0 +1,11 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "USers",
+            "database": "${workspaceFolder:Learn Go from fundamentals}/12section/2-query/data.db"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
